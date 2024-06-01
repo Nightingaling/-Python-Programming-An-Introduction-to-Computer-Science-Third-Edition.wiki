@@ -1,0 +1,2 @@
+Welcome to the -Python-Programming-An-Introduction-to-Computer-Science-Third-Edition wiki!
+![image](https://github.com/Nightingaling/-Python-Programming-An-Introduction-to-Computer-Science-Third-Edition/assets/130979519/4c174733-b5ea-477b-9650-17342bd81821)
